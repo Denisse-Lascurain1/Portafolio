@@ -1,40 +1,53 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Portafolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículum</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
-    <header>
-        <nav>
-            <h2 class="logo">Emily Denisse C L</h2>
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre">Sobre mí</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <!-- SECCIÓN INICIO -->
-    <section id="inicio" class="hero">
-        <h1>Hola, soy <span>Corano Lascurain Emily Denisse</span></h1>
-        <p>Estudiante en Ingeniería en Sistemas Computacionales</p>
-        <a href="#contacto" class="btn">Contáctame</a>
+<body>
+
+<div class="container">
+
+  <!-- COLUMNA IZQUIERDA -->
+  <aside class="left">
+    <div class="perfil">
+      <img src="img/foto.jpg" alt="Foto">
+      <h2>Corano Lascurain Emily Denisse </h2>
+      <p class="profesion">Estudiante en sistemas computacionales</p>
+    </div>
+
+    <section class="info">
+      <h3>Contacto</h3>
+      <p> telefono: 55 51 49 30 22</p>
+      <p> Correo :emilydeco39@gmail.com</p>
+     
     </section>
 
-    <!-- SOBRE MI -->
-    <section id="sobre" class="sobre-mi">
-        <div class="sobre-contenedor">
+    <section class="info">
+      <h3>Idiomas</h3>
+      <p>Español</p>
+     
+    </section>
 
-            <img src="img/foto.jpg" alt="Foto de Emily" class="foto-sobre">
+    <section class="info">
+      <h3>Habilidades</h3>
+      <ul>
+        <li>Comunicación</li>
+        <li>Liderazgo</li>
+        <li>Trabajo en equipo</li>
+        <li>Creatividad</li>
+      </ul>
+    </section>
+  </aside>
 
-            <div class="sobre-texto">
-                <p>
+  <!-- COLUMNA DERECHA -->
+  <main class="right">
+    <section class="sobre-mi">
+      <h2>Acerca de mí</h2>
+      <p>
                     Hola, soy <strong>Corano Lascurain Emily Denisse</strong>,
                     estudiante de <strong>Ingeniería en Sistemas Computacionales</strong>.
                     Me considero una persona responsable, dedicada y con gran interés por
@@ -52,13 +65,9 @@
                     el cual consiste en una tienda web enfocada en la venta de productos gamer
                     (teclados mecánicos, mouse, sillas, audífonos, etc.).
                 </p>
-            </div>
 
-        </div>
     </section>
-
-    <!-- PROYECTOS -->
-    <section id="proyectos" class="proyectos">
+<section id="proyectos" class="proyectos">
         <h2>Proyectos</h2>
         <div class="grid">
             <div class="card">
@@ -76,11 +85,15 @@
         </div>
     </section>
 
-    <!-- CONTACTO -->
-    <section id="contacto" class="contacto">
-        <h2>Contáctame</h2>
-        <p>Correo: emilydeco39@gmail.com</p>
+
+ 
+
+    Institución - Año</strong><br>Descripción o especialización.</p>
     </section>
+  </main>
+
+</div>
+
 
 </body>
 </html>
